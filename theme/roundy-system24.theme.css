@@ -10,7 +10,7 @@
 */
 
 /* import theme modules */
-@import url('https://raw.githubusercontent.com/r-ddle/roundy-system24/main/theme/system24.css');
+@import url('https://raw.githubusercontent.com/r-ddle/roundy-system24/refs/heads/main/theme/system24.css');
 
 body {
     /* font, change to '' for default discord font */
